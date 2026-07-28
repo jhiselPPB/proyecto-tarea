@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Clientes | La Polar</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body
+    style="background:#FFF8F3;">
+
+    <div class="container-fluid">
+
+        <div class="row">
+
+            <!-- ==========================================
+                    MENÚ LATERAL
+            =========================================== -->
+
+            <aside
+                class="col-lg-2 col-md-3 p-0 shadow-sm"
+                style="background:#FFF1E6; min-height:100vh;">
+
+                <div
+                    class="text-center py-4">
+
+                    <img
+                        src="img/logo.png"
+                        class="img-fluid"
+                        style="width:95px;">
+
+                    <h4
+                        class="fw-bold mt-3"
+                        style="color:#8A5A44;">
+
+                        La Polar
+
+                    </h4>
+
+                    <small
+                        class="text-muted">
+
+                        Panel Administrativo
+
+                    </small>
+
+                </div>
+
+                <hr>
+
+                <div
+                    class="px-3">
+
+                    <a
+                        href="dashboard.html"
+                        class="btn w-100 text-start mb-2"
+                        style="background:#FFF7F0; color:#7A5A45;">
+
+                        <i
+                            class="bi bi-speedometer2 me-2"></i>
+
+                        Dashboard
+
+                    </a>
+
+                    <a
+                        href="inventario.html"
+                        class="btn w-100 text-start mb-2"
+                        style="background:#FFF7F0; color:#7A5A45;">
+
+                        <i
+                            class="bi bi-box-seam-fill me-2"></i>
+
+                        Inventario
+
+                    </a>
+
+                    <a
+                        href="pedidos.html"
+                        class="btn w-100 text-start mb-2"
+                        style="background:#FFF7F0; color:#7A5A45;">
+
+                        <i
+                            class="bi bi-bag-check-fill me-2"></i>
+
+                        Pedidos
+
+                    </a>
+
+                    <a
+                        href="clientes.html"
+                        class="btn w-100 text-start mb-2"
+                        style="background:#DDB892; color:white;">
+
+                        <i
+                            class="bi bi-people-fill me-2"></i>
+
+                        Clientes
+
+                    </a>
+
+                    <a
+                        href="ventas.html"
+                        class="btn w-100 text-start mb-2"
+                        style="background:#FFF7F0; color:#7A5A45;">
+
+                        <i
+                            class="bi bi-cash-stack me-2"></i>
+
+                        Ventas
+
+                    </a>
+
+                    <a
+                        href="reportes.html"
+                        class="btn w-100 text-start"
+                        style="background:#FFF7F0; color:#7A5A45;">
+
+                        <i
+                            class="bi bi-bar-chart-fill me-2"></i>
+
+                        Reportes
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+            <!-- ==========================================
+                    CONTENIDO PRINCIPAL
+            =========================================== -->
+
+            <main
+                class="col-lg-10 col-md-9">
+
+                <nav
+                    class="navbar bg-white shadow-sm px-4 py-3">
+
+                    <div
+                        class="container-fluid">
+
+                        <div>
+
+                            <h3
+                                class="fw-bold mb-0"
+                                style="color:#8A5A44;">
+
+                                Clientes
+
+                            </h3>
+
+                            <small
+                                class="text-muted">
+
+                                Administración de clientes registrados
+
+                            </small>
+
+                        </div>
+
+                        <div
+                            class="d-flex align-items-center">
+
+                            <button
+                                class="btn position-relative me-4">
+
+                                <i
+                                    class="bi bi-bell-fill fs-5"
+                                    style="color:#C79A7A;"></i>
+
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+
+                                    6
+
+                                </span>
+
+                            </button>
+
+                            <img
+                                src="img/admin.jpg"
+                                class="rounded-circle shadow"
+                                width="45"
+                                height="45">
+
+                        </div>
+
+                    </div>
+
+                </nav>
+
+                <!-- ==========================================
+                        ENCABEZADO
+                =========================================== -->
+
+                <section
+                    class="container-fluid mt-4">
+
+                    <article
+                        class="rounded-4 shadow-sm p-4"
+                        style="background:#FFF4EA;">
+
+                        <div
+                            class="d-flex justify-content-between align-items-center flex-wrap">
+
+                            <div>
+
+                                <h2
+                                    class="fw-bold"
+                                    style="color:#8A5A44;">
+
+                                    Gestión de Clientes
+
+                                </h2>
+
+                                <p
+                                    class="text-muted mb-0">
+
+                                    Administra la información de los clientes registrados y consulta su historial de compras.
+
+                                </p>
+
+                            </div>
+
+                            <button
+                                class="btn px-4 py-2"
+                                style="background:#DDB892; color:white;">
+
+                                <i
+                                    class="bi bi-person-plus-fill me-2"></i>
+
+                                Nuevo Cliente
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </section>
+                                <!-- ==========================================
+                        TARJETAS RESUMEN
+                =========================================== -->
+
+                <section
+                    class="container-fluid mt-4">
+
+                    <div
+                        class="row">
+
+                        <div
+                            class="col-xl-3 col-md-6 mb-4">
+
+                            <article
+                                class="card border-0 shadow rounded-4 h-100">
+
+                                <div
+                                    class="card-body">
+
+                                    <div
+                                        class="d-flex justify-content-between align-items-center">
+
+                                        <div>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Clientes Registrados
+
+                                            </small>
+
+                                            <h2
+                                                class="fw-bold mt-2">
+
+                                                324
+
+                                            </h2>
+
+                                        </div>
+
+                                        <div
+                                            class="rounded-circle p-3"
+                                            style="background:#FFF1E6;">
+
+                                            <i
+                                                class="bi bi-people-fill fs-2"
+                                                style="color:#C28A67;"></i>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                        <div
+                            class="col-xl-3 col-md-6 mb-4">
+
+                            <article
+                                class="card border-0 shadow rounded-4 h-100">
+
+                                <div
+                                    class="card-body">
+
+                                    <div
+                                        class="d-flex justify-content-between align-items-center">
+
+                                        <div>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Clientes Nuevos
+
+                                            </small>
+
+                                            <h2
+                                                class="fw-bold mt-2">
+
+                                                18
+
+                                            </h2>
+
+                                        </div>
+
+                                        <div
+                                            class="rounded-circle p-3"
+                                            style="background:#EEF8F1;">
+
+                                            <i
+                                                class="bi bi-person-plus-fill fs-2"
+                                                style="color:#5E9C76;"></i>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                        <div
+                            class="col-xl-3 col-md-6 mb-4">
+
+                            <article
+                                class="card border-0 shadow rounded-4 h-100">
+
+                                <div
+                                    class="card-body">
+
+                                    <div
+                                        class="d-flex justify-content-between align-items-center">
+
+                                        <div>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Clientes Activos
+
+                                            </small>
+
+                                            <h2
+                                                class="fw-bold mt-2">
+
+                                                289
+
+                                            </h2>
+
+                                        </div>
+
+                                        <div
+                                            class="rounded-circle p-3"
+                                            style="background:#EEF8F1;">
+
+                                            <i
+                                                class="bi bi-person-check-fill fs-2"
+                                                style="color:#5E9C76;"></i>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                        <div
+                            class="col-xl-3 col-md-6 mb-4">
+
+                            <article
+                                class="card border-0 shadow rounded-4 h-100">
+
+                                <div
+                                    class="card-body">
+
+                                    <div
+                                        class="d-flex justify-content-between align-items-center">
+
+                                        <div>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Clientes Inactivos
+
+                                            </small>
+
+                                            <h2
+                                                class="fw-bold mt-2">
+
+                                                35
+
+                                            </h2>
+
+                                        </div>
+
+                                        <div
+                                            class="rounded-circle p-3"
+                                            style="background:#FCECEC;">
+
+                                            <i
+                                                class="bi bi-person-x-fill fs-2"
+                                                style="color:#D26A6A;"></i>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- ==========================================
+                        FILTROS
+                =========================================== -->
+
+                <section
+                    class="container-fluid mb-4">
+
+                    <article
+                        class="card border-0 shadow rounded-4">
+
+                        <div
+                            class="card-body">
+
+                            <div
+                                class="row g-3 align-items-end">
+
+                                <div
+                                    class="col-lg-4">
+
+                                    <label
+                                        class="form-label fw-semibold">
+
+                                        Buscar Cliente
+
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        placeholder="Nombre, apellido o correo...">
+
+                                </div>
+
+                                <div
+                                    class="col-lg-3">
+
+                                    <label
+                                        class="form-label fw-semibold">
+
+                                        Estado
+
+                                    </label>
+
+                                    <select
+                                        class="form-select">
+
+                                        <option>Todos</option>
+
+                                        <option>Activo</option>
+
+                                        <option>Inactivo</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div
+                                    class="col-lg-3">
+
+                                    <label
+                                        class="form-label fw-semibold">
+
+                                        Fecha de Registro
+
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        class="form-control">
+
+                                </div>
+
+                                <div
+                                    class="col-lg-2">
+
+                                    <button
+                                        class="btn w-100"
+                                        style="background:#DDB892; color:white;">
+
+                                        <i
+                                            class="bi bi-search me-2"></i>
+
+                                        Buscar
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+                                <!-- ==========================================
+                        TABLA DE CLIENTES
+                =========================================== -->
+
+                <section
+                    class="container-fluid mb-5">
+
+                    <article
+                        class="card border-0 shadow rounded-4">
+
+                        <div
+                            class="card-body p-4">
+
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-4">
+
+                                <h4
+                                    class="fw-bold mb-0"
+                                    style="color:#8A5A44;">
+
+                                    Lista de Clientes
+
+                                </h4>
+
+                                <button
+                                    class="btn"
+                                    style="background:#DDB892; color:white;">
+
+                                    <i
+                                        class="bi bi-arrow-clockwise me-2"></i>
+
+                                    Actualizar
+
+                                </button>
+
+                            </div>
+
+                            <div
+                                class="table-responsive">
+
+                                <table
+                                    class="table table-hover align-middle">
+
+                                    <thead
+                                        style="background:#FFF1E6;">
+
+                                        <tr>
+
+                                            <th>Foto</th>
+
+                                            <th>Cliente</th>
+
+                                            <th>Correo</th>
+
+                                            <th>Teléfono</th>
+
+                                            <th>Registro</th>
+
+                                            <th>Compras</th>
+
+                                            <th>Estado</th>
+
+                                            <th class="text-center">
+
+                                                Acciones
+
+                                            </th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+
+                                            <td>
+
+                                                <img
+                                                    src="img/cliente1.jpg"
+                                                    class="rounded-circle"
+                                                    width="50"
+                                                    height="50">
+
+                                            </td>
+
+                                            <td>
+
+                                                María Pérez
+
+                                            </td>
+
+                                            <td>
+
+                                                maria@email.com
+
+                                            </td>
+
+                                            <td>
+
+                                                71234567
+
+                                            </td>
+
+                                            <td>
+
+                                                12/03/2026
+
+                                            </td>
+
+                                            <td>
+
+                                                18
+
+                                            </td>
+
+                                            <td>
+
+                                                <span
+                                                    class="badge bg-success">
+
+                                                    Activo
+
+                                                </span>
+
+                                            </td>
+
+                                            <td
+                                                class="text-center">
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#DDEEFF;">
+
+                                                    <i
+                                                        class="bi bi-eye-fill"></i>
+
+                                                </button>
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#CDE8D5;">
+
+                                                    <i
+                                                        class="bi bi-pencil-fill"></i>
+
+                                                </button>
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#F7D6D6;">
+
+                                                    <i
+                                                        class="bi bi-trash-fill"></i>
+
+                                                </button>
+
+                                            </td>
+
+                                        </tr>
+
+                                        <tr>
+
+                                            <td>
+
+                                                <img
+                                                    src="img/cliente2.jpg"
+                                                    class="rounded-circle"
+                                                    width="50"
+                                                    height="50">
+
+                                            </td>
+
+                                            <td>
+
+                                                Carlos Rojas
+
+                                            </td>
+
+                                            <td>
+
+                                                carlos@email.com
+
+                                            </td>
+
+                                            <td>
+
+                                                72345678
+
+                                            </td>
+
+                                            <td>
+
+                                                28/02/2026
+
+                                            </td>
+
+                                            <td>
+
+                                                9
+
+                                            </td>
+
+                                            <td>
+
+                                                <span
+                                                    class="badge bg-success">
+
+                                                    Activo
+
+                                                </span>
+
+                                            </td>
+
+                                            <td
+                                                class="text-center">
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#DDEEFF;">
+
+                                                    <i
+                                                        class="bi bi-eye-fill"></i>
+
+                                                </button>
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#CDE8D5;">
+
+                                                    <i
+                                                        class="bi bi-pencil-fill"></i>
+
+                                                </button>
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#F7D6D6;">
+
+                                                    <i
+                                                        class="bi bi-trash-fill"></i>
+
+                                                </button>
+
+                                            </td>
+
+                                        </tr>
+
+                                        <tr>
+
+                                            <td>
+
+                                                <img
+                                                    src="img/cliente3.jpg"
+                                                    class="rounded-circle"
+                                                    width="50"
+                                                    height="50">
+
+                                            </td>
+
+                                            <td>
+
+                                                Ana Flores
+
+                                            </td>
+
+                                            <td>
+
+                                                ana@email.com
+
+                                            </td>
+
+                                            <td>
+
+                                                73456789
+
+                                            </td>
+
+                                            <td>
+
+                                                08/04/2026
+
+                                            </td>
+
+                                            <td>
+
+                                                5
+
+                                            </td>
+
+                                            <td>
+
+                                                <span
+                                                    class="badge bg-warning text-dark">
+
+                                                    Inactivo
+
+                                                </span>
+
+                                            </td>
+
+                                            <td
+                                                class="text-center">
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#DDEEFF;">
+
+                                                    <i
+                                                        class="bi bi-eye-fill"></i>
+
+                                                </button>
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#CDE8D5;">
+
+                                                    <i
+                                                        class="bi bi-pencil-fill"></i>
+
+                                                </button>
+
+                                                <button
+                                                    class="btn btn-sm"
+                                                    style="background:#F7D6D6;">
+
+                                                    <i
+                                                        class="bi bi-trash-fill"></i>
+
+                                                </button>
+
+                                            </td>
+
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+                                <!-- ==========================================
+                        RESUMEN Y ACTIVIDAD
+                =========================================== -->
+
+                <section
+                    class="container-fluid mb-5">
+
+                    <div
+                        class="row">
+
+                        <!-- Resumen -->
+
+                        <div
+                            class="col-lg-6 mb-4">
+
+                            <article
+                                class="card border-0 shadow rounded-4 h-100">
+
+                                <div
+                                    class="card-body p-4">
+
+                                    <h4
+                                        class="fw-bold mb-4"
+                                        style="color:#8A5A44;">
+
+                                        Resumen de Clientes
+
+                                    </h4>
+
+                                    <div
+                                        class="row text-center">
+
+                                        <div
+                                            class="col-3">
+
+                                            <h3
+                                                class="fw-bold"
+                                                style="color:#C28A67;">
+
+                                                324
+
+                                            </h3>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Total
+
+                                            </small>
+
+                                        </div>
+
+                                        <div
+                                            class="col-3">
+
+                                            <h3
+                                                class="fw-bold text-success">
+
+                                                289
+
+                                            </h3>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Activos
+
+                                            </small>
+
+                                        </div>
+
+                                        <div
+                                            class="col-3">
+
+                                            <h3
+                                                class="fw-bold text-warning">
+
+                                                18
+
+                                            </h3>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Nuevos
+
+                                            </small>
+
+                                        </div>
+
+                                        <div
+                                            class="col-3">
+
+                                            <h3
+                                                class="fw-bold text-danger">
+
+                                                35
+
+                                            </h3>
+
+                                            <small
+                                                class="text-muted">
+
+                                                Inactivos
+
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                        <!-- Clientes Frecuentes -->
+
+                        <div
+                            class="col-lg-6 mb-4">
+
+                            <article
+                                class="card border-0 shadow rounded-4 h-100">
+
+                                <div
+                                    class="card-body p-4">
+
+                                    <h4
+                                        class="fw-bold mb-4"
+                                        style="color:#8A5A44;">
+
+                                        Clientes Frecuentes
+
+                                    </h4>
+
+                                    <ul
+                                        class="list-group list-group-flush">
+
+                                        <li
+                                            class="list-group-item d-flex justify-content-between">
+
+                                            María Pérez
+
+                                            <span
+                                                class="badge rounded-pill"
+                                                style="background:#DDB892;">
+
+                                                18 compras
+
+                                            </span>
+
+                                        </li>
+
+                                        <li
+                                            class="list-group-item d-flex justify-content-between">
+
+                                            Carlos Rojas
+
+                                            <span
+                                                class="badge rounded-pill"
+                                                style="background:#DDB892;">
+
+                                                15 compras
+
+                                            </span>
+
+                                        </li>
+
+                                        <li
+                                            class="list-group-item d-flex justify-content-between">
+
+                                            Ana Flores
+
+                                            <span
+                                                class="badge rounded-pill"
+                                                style="background:#DDB892;">
+
+                                                12 compras
+
+                                            </span>
+
+                                        </li>
+
+                                        <li
+                                            class="list-group-item d-flex justify-content-between">
+
+                                            Luis Mendoza
+
+                                            <span
+                                                class="badge rounded-pill"
+                                                style="background:#DDB892;">
+
+                                                10 compras
+
+                                            </span>
+
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PAGINACIÓN -->
+
+                    <nav>
+
+                        <ul
+                            class="pagination justify-content-end">
+
+                            <li
+                                class="page-item disabled">
+
+                                <a
+                                    class="page-link">
+
+                                    Anterior
+
+                                </a>
+
+                            </li>
+
+                            <li
+                                class="page-item active">
+
+                                <a
+                                    class="page-link">
+
+                                    1
+
+                                </a>
+
+                            </li>
+
+                            <li
+                                class="page-item">
+
+                                <a
+                                    class="page-link">
+
+                                    2
+
+                                </a>
+
+                            </li>
+
+                            <li
+                                class="page-item">
+
+                                <a
+                                    class="page-link">
+
+                                    3
+
+                                </a>
+
+                            </li>
+
+                            <li
+                                class="page-item">
+
+                                <a
+                                    class="page-link">
+
+                                    Siguiente
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </nav>
+
+                </section>
+
+                <!-- ==========================================
+                        FOOTER
+                =========================================== -->
+
+                <footer
+                    class="text-center py-4 mt-5">
+
+                    <hr>
+
+                    <p
+                        class="text-muted mb-0">
+
+                        © 2026 La Polar | Panel Administrativo
+
+                    </p>
+
+                </footer>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+
+    </script>
+
+</body>
+
+</html>
